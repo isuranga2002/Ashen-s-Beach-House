@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ashen's Beach House | Beachfront Guest House in Boossa</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Ashen's Beach House, Boossa, Rillamba, beachfront, private beach, Galle, Sri Lanka" name="keywords">
+    <meta content="Ashen's Beach House in Boossa offers direct beachfront access, private beach area, sea-view rooms, breakfast, free WiFi, free parking and family hosting." name="description">
+
+    <link href="assets/logo.webp" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Yeseva+One&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --ocean: #006b83;
+            --sand: #f8efe2;
+            --leaf: #12805c;
+            --ink: #17202a;
+        }
+
+        body {
+            color: var(--ink);
+            background: #fffaf3;
+        }
+
+        a {
+            color: var(--ocean);
+        }
+
+        .btn.btn-primary {
+            background: var(--ocean);
+            border-color: var(--ocean);
+        }
+
+        .btn.btn-primary:hover {
+            background: #045565;
+            border-color: #045565;
+        }
+
+        .btn.btn-outline-light:hover {
+            color: var(--ocean);
+        }
+
+        .navbar {
+            background: rgba(7, 35, 48, .72);
+            backdrop-filter: blur(10px);
+        }
+
+        .brand-mark {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-mark img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: contain;
+            background: #fff;
+            padding: 5px;
+        }
+
+        .brand-title {
+            display: block;
+            color: #fff;
+            font-family: "Yeseva One", serif;
+            font-size: 28px;
+            line-height: 1;
+        }
+
+        .brand-subtitle {
+            color: rgba(255, 255, 255, .72);
+            font-size: 11px;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+
+        .hero {
+            min-height: 100vh;
+            background:
+                linear-gradient(110deg, rgba(5, 32, 43, .82), rgba(5, 32, 43, .45) 46%, rgba(5, 32, 43, .18)),
+                var(--hero-image, url("img/ashens-enhanced/hero-garden-ocean.png")) center center / cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            padding-top: 120px;
+            transition: background-image 1.2s ease-in-out;
+        }
+
+        .hero h1,
+        .section-title,
+        .stat-number {
+            font-family: "Yeseva One", serif;
+        }
+
+        .hero h1 {
+            color: #fff !important;
+            text-shadow: 0 6px 28px rgba(0, 0, 0, .36);
+        }
+
+        .booking-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, .14);
+            border: 1px solid rgba(255, 255, 255, .28);
+            border-radius: 999px;
+            padding: 8px 14px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .score-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 48px;
+            min-height: 42px;
+            border-radius: 10px 10px 10px 0;
+            background: #003b95;
+            color: #fff;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .hero-card,
+        .info-card,
+        .room-card,
+        .review-card,
+        .facility-panel {
+            background: #fff;
+            border: 1px solid rgba(10, 78, 91, .11);
+            border-radius: 18px;
+            box-shadow: 0 24px 55px rgba(8, 43, 52, .09);
+        }
+
+        .hero-card {
+            color: var(--ink);
+            padding: 26px;
+        }
+
+        .quick-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 13px;
+            border-radius: 999px;
+            background: rgba(18, 128, 92, .1);
+            color: #075f44;
+            font-weight: 600;
+            margin: 0 8px 10px 0;
+            font-size: 14px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            grid-auto-rows: 230px;
+            gap: 12px;
+        }
+
+        .photo-grid img,
+        .gallery-tile img,
+        .room-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-grid .large {
+            grid-row: span 2;
+        }
+
+        .photo-grid a,
+        .gallery-tile {
+            overflow: hidden;
+            border-radius: 16px;
+            display: block;
+            background: #e9f3f2;
+        }
+
+        .photo-grid img,
+        .gallery-tile img {
+            transition: transform .5s ease;
+        }
+
+        .photo-grid a:hover img,
+        .gallery-tile:hover img {
+            transform: scale(1.04);
+        }
+
+        .section-kicker {
+            color: var(--ocean);
+            font-family: "Dancing Script", cursive;
+            font-size: 28px;
+            margin-bottom: 0;
+        }
+
+        .stat-strip {
+            background:
+                linear-gradient(rgba(6, 56, 70, .88), rgba(6, 56, 70, .88)),
+                url("img/ashens-enhanced/verandah-garden.png") center center / cover no-repeat;
+        }
+
+        .stat-number {
+            color: #fff;
+            font-size: 48px;
+        }
+
+        .facility-icon {
+            color: var(--leaf);
+            font-size: 22px;
+            width: 28px;
+            text-align: center;
+        }
+
+        .room-card {
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .room-image {
+            height: 270px;
+            overflow: hidden;
+        }
+
+        .review-card {
+            height: 100%;
+            padding: 24px;
+        }
+
+        .reservation-menu {
+            min-width: 240px;
+            border: 0;
+            border-radius: 16px;
+            padding: 10px;
+            box-shadow: 0 22px 48px rgba(5, 30, 42, .22);
+        }
+
+        .reservation-menu .dropdown-item {
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-weight: 600;
+        }
+
+        .review-slider {
+            overflow: hidden;
+            position: relative;
+            mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        }
+
+        .review-track {
+            display: flex;
+            gap: 24px;
+            width: max-content;
+            animation: reviewMarquee 90s linear infinite alternate;
+        }
+
+        .review-slider:hover .review-track {
+            animation-play-state: paused;
+        }
+
+        .review-slide {
+            width: 360px;
+            flex: 0 0 auto;
+        }
+
+        .review-meta {
+            color: #6c757d;
+            font-size: 13px;
+        }
+
+        @keyframes reviewMarquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(calc(-100% + 100vw)); }
+        }
+
+        .avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--leaf);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .map-shell {
+            border-radius: 22px;
+            padding: 12px;
+            background: linear-gradient(135deg, #0f8ea6, #f4c36b);
+            box-shadow: 0 22px 46px rgba(5, 61, 74, .18);
+            position: relative;
+        }
+
+        .map-shell iframe {
+            width: 100%;
+            height: 480px;
+            border: 0;
+            border-radius: 14px;
+            display: block;
+            background: #fff;
+            position: relative;
+            z-index: 2;
+        }
+
+        .map-caption {
+            position: absolute;
+            left: 28px;
+            bottom: 28px;
+            z-index: 3;
+            background: rgba(6, 31, 42, .86);
+            color: #fff;
+            border-radius: 14px;
+            padding: 12px 16px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+        }
+
+        .nearby-list li,
+        .facility-list li {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 8px 0;
+            border-bottom: 1px solid #edf1f2;
+        }
+
+        .nearby-list li:last-child,
+        .facility-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .footer {
+            background: #061f2a !important;
+        }
+
+        @media (max-width: 991.98px) {
+            .hero {
+                min-height: auto;
+                padding: 150px 0 70px;
+            }
+
+            .photo-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-auto-rows: 170px;
+            }
+
+            .photo-grid .large {
+                grid-column: span 2;
+                grid-row: span 2;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .photo-grid .large {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark px-lg-5 fixed-top">
+        <a href="#home" class="navbar-brand ms-4 ms-lg-0">
+            <span class="brand-mark">
+                <img src="assets/logo.webp" alt="Ashen's Beach House logo">
+                <span>
+                    <span class="brand-title">Ashen's Beach House</span>
+                    <span class="brand-subtitle">Boossa beachfront</span>
+                </span>
+            </span>
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav mx-auto p-4 p-lg-0">
+                <a href="#home" class="nav-item nav-link active">Home</a>
+                <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#rooms" class="nav-item nav-link">Rooms</a>
+                <a href="#reviews" class="nav-item nav-link">Reviews</a>
+                <a href="#facilities" class="nav-item nav-link">Facilities</a>
+                <a href="Gallery.html" class="nav-item nav-link">Gallery</a>
+                <a href="#location" class="nav-item nav-link">Location</a>
+            </div>
+            <div class="dropdown ms-lg-3">
+                <button class="btn btn-primary dropdown-toggle" type="button" id="reservationMenu" data-bs-toggle="dropdown" aria-expanded="false">Reservation</button>
+                <ul class="dropdown-menu dropdown-menu-end reservation-menu" aria-labelledby="reservationMenu">
+                    <li><button class="dropdown-item" type="button" data-bs-toggle="modal" data-bs-target="#whatsappReservationModal"><i class="fab fa-whatsapp me-2 text-success"></i>WhatsApp enquiry</button></li>
+                    <li><a class="dropdown-item" href="https://www.booking.com/Share-rlRtrUz" target="_blank" rel="noopener"><i class="fas fa-bed me-2 text-primary"></i>Booking.com</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="booking-badge"><i class="fas fa-umbrella-beach"></i> Beachfront &middot; Private beach</span>
+                    <h1 class="display-2 mb-4">Ashen's Beach House</h1>
+                    <p class="fs-4 mb-4">"Nandana", Rillamba, 80260 Boossa, Sri Lanka</p>
+                    <p class="lead mb-5">A quiet guest house with direct beachfront access, a private beach area, sea views, breakfast, free WiFi and free private parking on site.</p>
+                    <a href="#rooms" class="btn btn-primary py-3 px-4 me-2">View Rooms</a>
+                    <button class="btn btn-outline-light py-3 px-4" type="button" data-bs-toggle="modal" data-bs-target="#whatsappReservationModal">Ask Availability</button>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-card">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div>
+                                <h4 class="mb-0">Exceptional</h4>
+                                <span class="text-muted">69 reviews</span>
+                            </div>
+                            <span class="score-box">9.7</span>
+                        </div>
+                        <p class="mb-4">Top-rated guest experiences mention the amazing beachfront location, clean comfortable rooms, helpful owners and good in-house food.</p>
+                        <div class="quick-pill"><i class="fas fa-map-marker-alt"></i> Excellent location</div>
+                        <div class="quick-pill"><i class="fas fa-wifi"></i> Fast free WiFi 77 Mbps</div>
+                        <div class="quick-pill"><i class="fas fa-parking"></i> Free private parking</div>
+                        <div class="quick-pill"><i class="fas fa-coffee"></i> Continental breakfast</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="container py-6" id="about">
+        <div class="text-center mx-auto mb-5" style="max-width: 760px;">
+            <p class="section-kicker">Verified Property Highlights</p>
+            <h2 class="section-title display-5">Beachfront Stay in Boossa</h2>
+            <p class="mb-0">The information below is taken only from the supplied Booking.com screenshots and provided property media.</p>
+        </div>
+
+        <div class="photo-grid mb-5">
+            <a class="large" href="img/ashens-enhanced/hero-garden-ocean.png"><img src="img/ashens-enhanced/hero-garden-ocean.png" alt="Beachfront garden at Ashen's Beach House"></a>
+            <a href="img/ashens-enhanced/room-double.png"><img src="img/ashens-enhanced/room-double.png" alt="Double room with turquoise bedding"></a>
+            <a href="img/ashens-enhanced/verandah-garden.png"><img src="img/ashens-enhanced/verandah-garden.png" alt="Verandah and garden"></a>
+            <a href="img/ashens-enhanced/beach-breakfast.webp"><img src="img/ashens-enhanced/beach-breakfast.webp" alt="Breakfast by the beach"></a>
+            <a href="img/ashens-enhanced/front-entrance.webp"><img src="img/ashens-enhanced/front-entrance.webp" alt="Front entrance of Ashen's Beach House"></a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="info-card h-100 p-4 p-lg-5">
+                    <h3 class="mb-4">About this property</h3>
+                    <p><strong>Beachfront location:</strong> Ashen's Beach House in Boossa offers a private beach area and direct beachfront access. Guests can relax on the sun terrace or in the lush garden, enjoying sea views and a tranquil setting.</p>
+                    <p><strong>Comfortable accommodation:</strong> Rooms feature air-conditioning, private bathrooms and modern amenities such as free WiFi, flat-screen TVs and soundproofing. Additional facilities include a lounge, shared kitchen and outdoor seating areas.</p>
+                    <p><strong>Convenient services:</strong> The guest house provides private check-in and check-out, a 24-hour front desk, daily housekeeping and free on-site parking. Services include room service, breakfast in the room and a tour desk.</p>
+                    <p class="mb-0"><strong>Local attractions:</strong> Boossa Beach is just a few steps away, while Galle Fort and Dutch Church Galle are 10 km away. Koggala Airport is 23 km from the property.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="info-card h-100 p-4 p-lg-5">
+                    <h3 class="mb-4">Most popular facilities</h3>
+                    <div class="row g-3">
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-wifi facility-icon"></i><span>Fast free WiFi (77 Mbps)</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-parking facility-icon"></i><span>Free parking</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-shuttle-van facility-icon"></i><span>Airport shuttle</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-umbrella-beach facility-icon"></i><span>Beachfront</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-concierge-bell facility-icon"></i><span>Room service</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-smoking-ban facility-icon"></i><span>Non-smoking rooms</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-water facility-icon"></i><span>Private beach area</span></div>
+                        <div class="col-sm-6 d-flex align-items-center"><i class="fas fa-mug-hot facility-icon"></i><span>Breakfast</span></div>
+                    </div>
+                    <hr class="my-4">
+                    <p class="mb-2"><strong>Property highlights:</strong> Top location, highly rated by recent guests.</p>
+                    <p class="mb-2"><strong>Breakfast info:</strong> Continental.</p>
+                    <p class="mb-0"><strong>Parking:</strong> Free private parking available on-site.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stat-strip py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3"><div class="stat-number">9.7</div><p class="text-white mb-0">Exceptional review score</p></div>
+                <div class="col-md-3"><div class="stat-number">69</div><p class="text-white mb-0">Guest reviews shown</p></div>
+                <div class="col-md-3"><div class="stat-number">10</div><p class="text-white mb-0">Host review score</p></div>
+                <div class="col-md-3"><div class="stat-number">4/5</div><p class="text-white mb-0">Booking.com quality rating</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-6" id="rooms">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+            <p class="section-kicker">Availability</p>
+            <h2 class="section-title display-5">Room Types Listed</h2>
+            <p class="mb-0">The supplied reference shows these two room types, each for 2 guests with 1 extra-large double bed.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="room-card">
+                    <div class="room-image"><img src="img/ashens-enhanced/room-double.png" alt="Deluxe Double Room with Sea View"></div>
+                    <div class="p-4">
+                        <h3>Deluxe Double Room with Sea View</h3>
+                        <p class="mb-3">1 extra-large double bed &middot; 2 guests</p>
+                        <div class="quick-pill"><i class="fas fa-snowflake"></i> Air conditioning</div>
+                        <div class="quick-pill"><i class="fas fa-bath"></i> Private bathroom</div>
+                        <div class="quick-pill"><i class="fas fa-wifi"></i> Free WiFi</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="room-card">
+                    <div class="room-image"><img src="img/ashens-enhanced/garden-gate.webp" alt="Balcony and sea view at Ashen's Beach House"></div>
+                    <div class="p-4">
+                        <h3>Deluxe Double Room with Balcony and Sea View</h3>
+                        <p class="mb-3">1 extra-large double bed &middot; 2 guests</p>
+                        <div class="quick-pill"><i class="fas fa-water"></i> Sea view</div>
+                        <div class="quick-pill"><i class="fas fa-door-open"></i> Balcony</div>
+                        <div class="quick-pill"><i class="fas fa-tv"></i> Flat-screen TV</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid bg-light py-6" id="reviews">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 760px;">
+                <p class="section-kicker">Guest Reviews</p>
+                <h2 class="section-title display-5">What Guests Highlight</h2>
+            </div>
+            <div class="review-slider mb-5" aria-label="Positive guest review carousel">
+                <div class="review-track">
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">S</span><div><strong>Sue</strong><br><span class="review-meta">United Kingdom &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Absolutely wonderful</h5><p class="mb-0">"As soon as I arrived, I thought WOW. The hosts are so accommodating and helpful. The scenery was amazing, breakfast by the sea was wonderful, and the food was freshly cooked and delicious."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">N</span><div><strong>Nicolas</strong><br><span class="review-meta">Germany &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Amazing stay</h5><p class="mb-0">"Amazing location, situated right on the beach. Clean and comfortable. Great owner, really helpful with organizing transport and good in-house food and drink services."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">A</span><div><strong>Advani</strong><br><span class="review-meta">India &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Relaxing and recharging</h5><p class="mb-0">"The location was perfect for us. Small, intimate and right on the ocean. A lovely courtyard, hammock to read in, ocean to look out upon, comfortable room and mattress."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">S</span><div><strong>Stanley</strong><br><span class="review-meta">United Kingdom &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Exceptional</h5><p class="mb-0">"Sanath, Ashen and their family were amazing hosts who were always there to help. The dinners and breakfasts were delicious. The location is great - right on the beach."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">C</span><div><strong>Chikkars</strong><br><span class="review-meta">Germany &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Exceptional</h5><p class="mb-0">"Great location, right on the beach. Away from all the crowds, yet easy to reach towns within 15 mins. Nice and friendly hosts. Excellent value for money."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">S</span><div><strong>Sharavanan</strong><br><span class="review-meta">India &middot; 10</span></div></div><span class="score-box">10</span></div><h5>A very nice place to stay</h5><p class="mb-0">"Sweet couple run this place and you feel welcome when you stay with them. They cooked a nice Sri Lankan breakfast for us. The best part is the beach and natural pool."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">L</span><div><strong>Lalith</strong><br><span class="review-meta">Sri Lanka &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Exceptional</h5><p class="mb-0">"Everything we asked of staff was provided. When the downpour came, transport was provided to and from a nearby restaurant. Checkout morning helped get a comfortable van."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">S</span><div><strong>Sarah</strong><br><span class="review-meta">United Kingdom &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Brilliant in Boossa</h5><p class="mb-0">"Fabulous location right on the beach. Great room, with air con and own bathroom with shower. Lovely family who go out of their way to be helpful. Great breakfasts too."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">F</span><div><strong>Field</strong><br><span class="review-meta">United Kingdom &middot; 9.0</span></div></div><span class="score-box">9.0</span></div><h5>Superb</h5><p class="mb-0">"Lovely people, great breakfast every day. We enjoyed the breakfast so much we asked for dinner too, and on our second night it was the best value meal we had."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">C</span><div><strong>Claire</strong><br><span class="review-meta">Guernsey &middot; 9.0</span></div></div><span class="score-box">9.0</span></div><h5>Total relaxation</h5><p class="mb-0">"The guesthouse is on a beautiful unspoilt beach. The family looked after us very well, moving sunbeds, tables and chairs for us to eat and relax wherever we wanted."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">M</span><div><strong>Marianne</strong><br><span class="review-meta">Denmark &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Great, safe, on the beach</h5><p class="mb-0">"Enjoy the wonderful breakfast almost on the beach, get overwhelmed by the sunset from the balcony, and feel at home immediately. The host is there to help you."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">A</span><div><strong>Alina</strong><br><span class="review-meta">Lithuania &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Exceptional</h5><p class="mb-0">"Great place. Friendly and helpful hosts. Delicious breakfast in a beautiful place on the ocean shore."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">V</span><div><strong>Viesturs</strong><br><span class="review-meta">Latvia &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Beautiful place, nice hosts</h5><p class="mb-0">"Very good place by the beach itself. Good breakfast and responsive hosts. Will definitely stay here again on my next trip."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">T</span><div><strong>Tobias</strong><br><span class="review-meta">Germany &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Private beach and excellent service</h5><p class="mb-0">"This place is incredible. It definitely belongs to one of our best accommodations on Sri Lanka. The couple is lovely and supplied us with all our needs."</p></div>
+                    <div class="review-card review-slide"><div class="d-flex align-items-center justify-content-between mb-3"><div class="d-flex align-items-center gap-3"><span class="avatar">A</span><div><strong>Andre</strong><br><span class="review-meta">Germany &middot; 10</span></div></div><span class="score-box">10</span></div><h5>Great place to stay and relax</h5><p class="mb-0">"The house is directly at the beach. The sea view is gorgeous, the family is super friendly, attentive and helpful, and the breakfasts were amazing."</p></div>
+                </div>
+            </div>
+            <div class="info-card p-4 p-lg-5">
+                <h3 class="mb-4">Review summary</h3>
+                <div class="row g-4">
+                    <div class="col-md-6"><strong>Location:</strong> Quiet spot directly on the coast, a short bus ride from Galle.</div>
+                    <div class="col-md-6"><strong>Beach access:</strong> Immediate entry to a sandy shore with natural rock pools.</div>
+                    <div class="col-md-6"><strong>Breakfast:</strong> Fresh fruit, eggs and juice served at tables overlooking the sea.</div>
+                    <div class="col-md-6"><strong>Host:</strong> Helpful owners assist with scooter rentals, transfers and surf lessons.</div>
+                    <div class="col-md-6"><strong>Staff:</strong> Attentive family team provide a warm welcome and daily service.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-6" id="facilities">
+        <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+            <p class="section-kicker">Facilities</p>
+            <h2 class="section-title display-5">Facilities of Ashen's Beach House</h2>
+            <p>Great facilities! Review score, 9.4.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4"><div class="facility-panel p-4 h-100"><h4>Great for your stay</h4><ul class="facility-list list-unstyled mb-0"><li><span>Air conditioning</span><i class="fas fa-check text-success"></i></li><li><span>Parking</span><i class="fas fa-check text-success"></i></li><li><span>Private bathroom</span><i class="fas fa-check text-success"></i></li><li><span>Free WiFi</span><i class="fas fa-check text-success"></i></li><li><span>View</span><i class="fas fa-check text-success"></i></li><li><span>Pets allowed</span><i class="fas fa-check text-success"></i></li><li><span>Kitchen</span><i class="fas fa-check text-success"></i></li><li><span>Room service</span><i class="fas fa-check text-success"></i></li></ul></div></div>
+            <div class="col-lg-4"><div class="facility-panel p-4 h-100"><h4>Kitchen and room amenities</h4><ul class="facility-list list-unstyled mb-0"><li><span>Shared kitchen</span><i class="fas fa-check text-success"></i></li><li><span>Cleaning products</span><i class="fas fa-check text-success"></i></li><li><span>Tumble dryer</span><i class="fas fa-check text-success"></i></li><li><span>Kitchenware</span><i class="fas fa-check text-success"></i></li><li><span>Washing machine</span><i class="fas fa-check text-success"></i></li><li><span>Clothes rack</span><i class="fas fa-check text-success"></i></li><li><span>Desk</span><i class="fas fa-check text-success"></i></li><li><span>TV</span><i class="fas fa-check text-success"></i></li></ul></div></div>
+            <div class="col-lg-4"><div class="facility-panel p-4 h-100"><h4>Services and general</h4><ul class="facility-list list-unstyled mb-0"><li><span>24-hour front desk</span><i class="fas fa-check text-success"></i></li><li><span>Private check-in/check-out</span><i class="fas fa-check text-success"></i></li><li><span>Tour desk</span><i class="fas fa-check text-success"></i></li><li><span>Daily housekeeping</span><i class="fas fa-check text-success"></i></li><li><span>Airport shuttle</span><i class="fas fa-check text-success"></i></li><li><span>Non-smoking rooms</span><i class="fas fa-check text-success"></i></li><li><span>Sun umbrellas</span><i class="fas fa-check text-success"></i></li><li><span>English spoken</span><i class="fas fa-check text-success"></i></li></ul></div></div>
+        </div>
+    </section>
+
+    <section class="container-fluid bg-light py-6">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <img class="img-fluid rounded-3 shadow" src="img/ashens-enhanced/beach-breakfast.webp" alt="Breakfast beside the beach at Ashen's Beach House">
+                </div>
+                <div class="col-lg-7">
+                    <p class="section-kicker">Hosted by Sanath Mendis</p>
+                    <h2 class="section-title display-5">Host Review Score 10</h2>
+                    <p>Right on the beach with air conditioned rooms and attached bathrooms, a well equipped kitchen, garden, and balcony overlooking the sea. The property is close to Galle, Hikkaduwa and Unawatuna beaches.</p>
+                    <p class="mb-0">Ashen's Beach House is located in the small fishing village of Boossa between Galle and Hikkaduwa. Public transport by bus and train is accessible, and nearby activities include beach visits, surfing, snorkelling, fishing and trips around Galle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-6" id="location">
+        <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+            <p class="section-kicker">Real Location</p>
+            <h2 class="section-title display-5">Property Surroundings</h2>
+            <p class="mb-0">Excellent location - direct map embed supplied for Ashen's Beach House.</p>
+        </div>
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <div class="map-shell">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.3835350900713!2d80.1509147!3d6.078910400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae1768c2e0d35bf%3A0x8e3766051acd5ff0!2sAshen&#39;s%20Beach%20House!5e0!3m2!1sen!2slk!4v1779518609359!5m2!1sen!2slk" width="600" height="480" style="border:0;" allowfullscreen="" loading="eager" referrerpolicy="no-referrer-when-downgrade" title="Map showing Ashen's Beach House"></iframe>
+                    <div class="map-caption"><strong>Ashen's Beach House</strong><br><small>"Nandana", Rillamba, Boossa</small></div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="info-card p-4 h-100">
+                    <h3 class="mb-4">Nearby places</h3>
+                    <ul class="nearby-list list-unstyled">
+                        <li><span>Boossa Beach</span><strong>2 m</strong></li>
+                        <li><span>Rathgama Beach</span><strong>450 m</strong></li>
+                        <li><span>Pitiwella Beach</span><strong>2.5 km</strong></li>
+                        <li><span>Dodanduwa Beach</span><strong>3.1 km</strong></li>
+                        <li><span>Narigama beach</span><strong>4.6 km</strong></li>
+                        <li><span>Boossa train station</span><strong>2 km</strong></li>
+                        <li><span>Rathgama train station</span><strong>2.4 km</strong></li>
+                        <li><span>Hikkaduwa Bus Stand</span><strong>9 km</strong></li>
+                        <li><span>Galle Fort National Museum</span><strong>9 km</strong></li>
+                        <li><span>Koggala Airport</span><strong>22 km</strong></li>
+                    </ul>
+                    <small class="text-muted">Shortest estimated walking or driving distances displayed; actual distances may vary.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid stat-strip py-6">
+        <div class="container text-center">
+            <p class="section-kicker text-warning">Stay at the Beach</p>
+            <h2 class="display-4 text-white section-title mb-4">Ashen's Beach House, Boossa</h2>
+            <p class="text-white-50 fs-5 mb-0 mx-auto" style="max-width: 760px;">Beachfront access, private beach area, breakfast, free WiFi, free parking, shared kitchen, room service and family hosting by the sea.</p>
+        </div>
+    </section>
+
+    <footer class="container-fluid bg-dark text-light footer pt-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <span class="brand-mark mb-3">
+                        <img src="assets/logo.webp" alt="Ashen's Beach House logo">
+                        <span>
+                            <span class="brand-title">Ashen's Beach House</span>
+                            <span class="brand-subtitle">Boossa beachfront</span>
+                        </span>
+                    </span>
+                    <p class="mt-3 mb-2"><i class="fa fa-map-marker-alt me-3"></i>"Nandana", Rillamba, 80260 Boossa, Sri Lanka</p>
+                    <p class="mb-0"><i class="fa fa-star me-3"></i>Exceptional 9.7 &middot; 69 reviews</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="text-white mb-4">Explore</h4>
+                    <a class="btn btn-link" href="#about">About</a>
+                    <a class="btn btn-link" href="#rooms">Rooms</a>
+                    <a class="btn btn-link" href="#reviews">Reviews</a>
+                    <a class="btn btn-link" href="#facilities">Facilities</a>
+                    <a class="btn btn-link" href="Gallery.html">Gallery</a>
+                    <a class="btn btn-link" href="#location">Location</a>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h4 class="text-white mb-4">Reservations</h4>
+                    <p>Choose WhatsApp for a quick direct enquiry, or continue on Booking.com.</p>
+                    <button class="btn btn-primary me-2 mb-2" type="button" data-bs-toggle="modal" data-bs-target="#whatsappReservationModal">WhatsApp</button>
+                    <a class="btn btn-outline-light mb-2" href="https://www.booking.com/Share-rlRtrUz" target="_blank" rel="noopener">Booking.com</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; 2026 <a href="#">Ashen's Beach House</a>.</div>
+                    <div class="col-md-6 text-center text-md-end">Designed by <a href="https://welcomeweb.com" target="_blank" rel="noopener">welcomeweb.com</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="whatsappReservationModal" tabindex="-1" aria-labelledby="whatsappReservationLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-3">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="whatsappReservationLabel">WhatsApp Reservation Enquiry</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form id="whatsappReservationForm">
+                    <div class="modal-body">
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <label class="form-label" for="arrivalDate">Arrival date</label>
+                                <input class="form-control" id="arrivalDate" type="date" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label" for="nightsCount">Nights</label>
+                                <input class="form-control" id="nightsCount" type="number" min="1" value="1" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label" for="adultCount">Adults</label>
+                                <input class="form-control" id="adultCount" type="number" min="1" value="2" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label" for="childCount">Children</label>
+                                <input class="form-control" id="childCount" type="number" min="0" value="0">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="roomType">Preferred room</label>
+                                <select class="form-select" id="roomType">
+                                    <option>Deluxe Double Room with Sea View</option>
+                                    <option>Deluxe Double Room with Balcony and Sea View</option>
+                                    <option>Not sure - please recommend</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="guestNotes">Other details</label>
+                                <textarea class="form-control" id="guestNotes" rows="3" placeholder="Arrival time, airport transfer, breakfast, special requests"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+                        <button type="submit" class="btn btn-primary"><i class="fab fa-whatsapp me-2"></i>Send WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const heroImages = [
+            'url("img/ashens-enhanced/hero-garden-ocean.png")',
+            'url("img/ashens-enhanced/verandah-garden.png")',
+            'url("img/ashens-enhanced/garden-gate.webp")',
+            'url("img/ashens-enhanced/beach-breakfast.webp")',
+            'url("img/ashens-enhanced/evening-garden.webp")'
+        ];
+        let heroIndex = 0;
+        setInterval(() => {
+            heroIndex = (heroIndex + 1) % heroImages.length;
+            document.querySelector('.hero').style.setProperty('--hero-image', heroImages[heroIndex]);
+        }, 6500);
+
+        document.getElementById('whatsappReservationForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const arrival = document.getElementById('arrivalDate').value || 'Not selected';
+            const nights = document.getElementById('nightsCount').value || '1';
+            const adults = document.getElementById('adultCount').value || '2';
+            const children = document.getElementById('childCount').value || '0';
+            const room = document.getElementById('roomType').value;
+            const notes = document.getElementById('guestNotes').value.trim() || 'No extra notes';
+            const message = [
+                "Hello Ashen's Beach House,",
+                "I would like to check availability.",
+                "",
+                `Arrival date: ${arrival}`,
+                `Nights: ${nights}`,
+                `Adults: ${adults}`,
+                `Children: ${children}`,
+                `Preferred room: ${room}`,
+                `Other details: ${notes}`
+            ].join('\n');
+            window.open(`https://wa.me/94775595302?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+        });
+    </script>
+</body>
+
+</html>
